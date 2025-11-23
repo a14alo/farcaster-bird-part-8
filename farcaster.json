@@ -1,0 +1,31 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "PurpleBird Farcaster",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_82f7fd87-93a4-4c3c-aa19-9c571894a358-riwCMyGlwBFX99tUfBwAoli0iFNsrR",
+    "homeUrl": "https://fat-primitive-380.app.ohara.ai",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_82f7fd87-93a4-4c3c-aa19-9c571894a358-riwCMyGlwBFX99tUfBwAoli0iFNsrR",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "PurpleBird Farcaster",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_82f7fd87-93a4-4c3c-aa19-9c571894a358-riwCMyGlwBFX99tUfBwAoli0iFNsrR"
+  },
+  "baseBuilder": {
+    "allowedAddresses": [
+      ""
+    ]
+  },
+  "accountAssociation": {
+    "header": "eyJmaWQiOjQ1MTE5MSwidHlwZSI6ImF1dGgiLCJrZXkiOiIweDZmNDBDRWY3NTc0QkQzODI1MzYwNjhEYmVCMmQ1QjU2MjhiZEZhQTYifQ",
+    "payload": "eyJkb21haW4iOiJmYXQtcHJpbWl0aXZlLTM4MC5hcHAub2hhcmEuYWkifQ",
+    "signature": "f4y6Fw/Kx1k/Lk6NXIh4BEGfLwrn7KRxRaZAXG9q7X93XebbxUrScr3jkwfkm5PS0+5HN001V27PJ2iIg+pHaBw="
+  }
+}
